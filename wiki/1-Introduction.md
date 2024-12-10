@@ -33,7 +33,7 @@ service-order는 주문 관리를 위한 웹 서비스입니다. 사용자는 �
 
 ## ERD
 
-![](../assets/images/order.png)
+![order](https://github.com/user-attachments/assets/04ebcfe9-c8f1-4dee-b851-d7872a63e7ba)
 
 ## 프로젝트 구조
 
